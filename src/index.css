@@ -1,0 +1,40 @@
+:root {
+  --bg: #f3f1ec;
+  --surface: #fbfaf7;
+  --ink: #141413;
+  --muted: #65635d;
+  --line: #e2dfd7;
+  --accent: #9a4a2a;
+  --dark-bg: #121211;
+  --dark-surface: #1b1b19;
+  --dark-line: #2c2b28;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background-color: var(--ink);
+  color: var(--surface);
+}
